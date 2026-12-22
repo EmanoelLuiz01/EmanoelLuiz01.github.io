@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emanoel Luiz — Desenvolvedor Web</title>
+  <meta name="description" content="Site pessoal de Emanoel Luiz: desenvolvimento web, segurança da informação, Linux e projetos com impacto social.">
+  <link rel="icon" href="https://github.com/EmanoelLuiz01.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="#inicio" aria-label="Voltar ao início">emanoel<span>.dev</span></a>
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#publicacoes">Publicações</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button id="btn-tema" class="btn-tema" type="button" aria-label="Alternar tema claro e escuro">☀️</button>
+  </header>
+
+  <main>
+    <!-- ===== INÍCIO ===== -->
+    <section id="inicio" class="hero">
+      <img class="avatar" src="https://github.com/EmanoelLuiz01.png" alt="Foto de Emanoel Luiz">
+      <p class="selo mono">$ whoami</p>
+      <h1>Emanoel Luiz</h1>
+      <p class="hero-subtitulo">Desenvolvedor web · Suporte técnico · Linux 🐧</p>
+      <p class="hero-texto">
+        De Igarassu, Pernambuco, construo sites e aplicativos que resolvem problemas de
+        verdade — para idosos lembrarem dos remédios, para uma turma se organizar, para
+        quem está aprendendo Libras. Tecnologia boa, pra mim, é a que ajuda gente de verdade.
+      </p>
+      <p class="aberto"><span class="ponto-verde"></span> Aberto a oportunidades — presencial ou remoto</p>
+
+      <div class="terminal" aria-label="Terminal de apresentação">
+        <div class="terminal-barra">
+          <span class="dot dot-vermelho"></span><span class="dot dot-amarelo"></span><span class="dot dot-verde"></span>
+          <span class="terminal-titulo">emanoel@linux: ~</span>
+        </div>
+        <div class="terminal-corpo">
+          <p><span class="prompt">➜ ~</span> <span id="terminal-digitando"></span><span class="cursor"></span></p>
+          <div id="terminal-saida" class="terminal-saida" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="hero-botoes">
+        <a class="btn btn-principal" href="#projetos">Conhecer meus projetos</a>
+        <a class="btn btn-secundario" href="#contato">Falar comigo</a>
+      </div>
+      <dl class="stats">
+        <div><dt data-contar="24">0</dt><dd>projetos publicados</dd></div>
+        <div><dt data-contar="178">0</dt><dd>contribuições no último ano</dd></div>
+        <div><dt>2023</dt><dd>codando desde</dd></div>
+        <div><dt data-contar="7">0</dt><dd>linguagens no repertório</dd></div>
+      </dl>
+    </section>
+
+    <div class="letreiro" aria-hidden="true">
+      <div class="letreiro-trilho">
+        <span>JavaScript ✦ PHP · Laravel ✦ Svelte ✦ Linux ✦ Neovim ✦ Segurança ✦ MySQL ✦ Node.js ✦ Scrum ✦ Acessibilidade ✦&nbsp;</span>
+        <span>JavaScript ✦ PHP · Laravel ✦ Svelte ✦ Linux ✦ Neovim ✦ Segurança ✦ MySQL ✦ Node.js ✦ Scrum ✦ Acessibilidade ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ===== SOBRE ===== -->
+    <section id="sobre" class="secao revelar">
+      <h2><span class="numero">01.</span> Sobre mim</h2>
+      <p>
+        Sou um estudante contínuo de tecnologia: o fascínio que começou quando eu era pequeno
+        virou dedicação e propósito de carreira. Estou concluindo o curso técnico de
+        <strong>Informática para Internet no IFPE Campus Igarassu</strong>, onde fui
+        <strong>aluno bolsista em projeto de extensão</strong>, aplicando conhecimento técnico
+        a problemas reais, e hoje atuo como <strong>estagiário de suporte técnico na DAGAI</strong>.
+      </p>
+      <p>
+        Meu foco é <strong>desenvolvimento web</strong>, do front-end em JavaScript ao back-end
+        em PHP com Laravel e Node.js, com um olho em <strong>segurança da informação</strong>:
+        validação de entradas contra SQL Injection e XSS, senhas protegidas com hash e até
+        autenticação com Passkeys e dois fatores fazem parte do meu jeito de programar.
+        Neste ano migrei para o <strong>Linux</strong> (Zorin OS), o que aprofundou meus estudos
+        em sistemas, linha de comando e infraestrutura — hoje programo até no terminal, com Neovim.
+      </p>
+
+      <h3>O que eu faço</h3>
+      <div class="cards-3">
+        <article class="card">
+          <h4>🌐 Desenvolvimento web</h4>
+          <p>Sites e aplicativos web responsivos, do HTML/CSS/JavaScript puro ao Svelte,
+             com back-end em PHP/Laravel, Node.js e MySQL.</p>
+        </article>
+        <article class="card">
+          <h4>🔒 Segurança</h4>
+          <p>Interesse e prática em segurança da informação: autenticação segura,
+             sanitização de dados e boas práticas desde a primeira linha.</p>
+        </article>
+        <article class="card">
+          <h4>🤝 Impacto social</h4>
+          <p>Projetos de acessibilidade e educação: saúde de idosos, Libras,
+             consumo consciente e organização de turmas.</p>
+        </article>
+      </div>
+
+      <h3>Minha caixa de ferramentas</h3>
+      <div class="tech-grupos">
+        <div class="tech-grupo">
+          <h4>Front-end</h4>
+          <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Svelte</li></ul>
+        </div>
+        <div class="tech-grupo">
+          <h4>Back-end</h4>
+          <ul class="chips"><li>PHP</li><li>Laravel</li><li>Node.js</li></ul>
+        </div>
+        <div class="tech-grupo">
+          <h4>Banco de dados</h4>
+          <ul class="chips"><li>MySQL</li><li>localStorage</li></ul>
+        </div>
+        <div class="tech-grupo">
+          <h4>Ambiente</h4>
+          <ul class="chips"><li>Linux</li><li>Git</li><li>GitHub</li><li>Vercel</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJETOS ===== -->
+    <section id="projetos" class="secao revelar">
+      <h2><span class="numero">02.</span> Projetos</h2>
+      <p class="secao-intro">Uma seleção do que eu já construí. O código de todos — e de outros
+         projetos menores — está no meu <a href="https://github.com/EmanoelLuiz01" target="_blank" rel="noopener">GitHub</a>.</p>
+      <div class="projetos-grid">
+
+        <article class="projeto">
+          <p class="projeto-tipo">Saúde · Acessibilidade</p>
+          <h3>Remédio na Hora</h3>
+          <p>Aplicativo web que ajuda idosos a não esquecerem dos remédios: doses do dia,
+             alarmes, histórico, alerta de estoque, contatos de emergência e botão SOS —
+             com fonte grande, alto contraste e navegação simples.</p>
+          <ul class="chips"><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>IHC</li></ul>
+          <p class="projeto-links">
+            <a href="https://emanoelluiz01.github.io/Remedio-na-hora-IHC/" target="_blank" rel="noopener">Ver funcionando ↗</a>
+            <a href="https://github.com/EmanoelLuiz01/Remedio-na-hora-IHC" target="_blank" rel="noopener">Código ↗</a>
+          </p>
+        </article>
+
+        <article class="projeto">
+          <p class="projeto-tipo">Educação · IFPE</p>
+          <h3>Site da Turma 2026.2</h3>
+          <p>O site oficial da minha turma de Informática para Internet: mural com todos os
+             alunos e seus GitHubs, grade de horários, tema claro/escuro e painel para o
+             professor atualizar tudo sem mexer no código.</p>
+          <ul class="chips"><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>localStorage</li></ul>
+          <p class="projeto-links"><a href="https://github.com/EmanoelLuiz01/Turma" target="_blank" rel="noopener">Código ↗</a></p>
+        </article>
+
+        <article class="projeto">
+          <p class="projeto-tipo">Impacto social</p>
+          <h3>Compra Consciente</h3>
+          <p>Plataforma educativa para ajudar as pessoas — especialmente mulheres — a pensarem
+             antes de comprar e evitarem compras por impulso. Nasceu no projeto de extensão
+             Dpex do IFPE, onde atuei como aluno bolsista no levantamento de requisitos.</p>
+          <ul class="chips"><li>JavaScript</li><li>CSS3</li><li>HTML5</li></ul>
+          <p class="projeto-links"><a href="https://github.com/EmanoelLuiz01/Compra-Consciente" target="_blank" rel="noopener">Código ↗</a></p>
+        </article>
+
+        <article class="projeto">
+          <p class="projeto-tipo">Acessibilidade · Libras</p>
+          <h3>Libras e Datilologia</h3>
+          <p>Projetos web para apoiar quem está aprendendo Libras, incluindo a datilologia
+             (o alfabeto manual), com aulas e atividades interativas.</p>
+          <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+          <p class="projeto-links">
+            <a href="https://apk-libras.vercel.app" target="_blank" rel="noopener">Ver funcionando ↗</a>
+            <a href="https://github.com/EmanoelLuiz01/apk_libras" target="_blank" rel="noopener">Código ↗</a>
+          </p>
+        </article>
+
+        <article class="projeto">
+          <p class="projeto-tipo">Meio ambiente · Laravel</p>
+          <h3>Trash Hunters</h3>
+          <p>Rede social colaborativa para combater o descarte irregular de lixo: denúncias com
+             foto, geolocalização e categoria do resíduo formam um mapa dos problemas ambientais
+             da cidade, com feed, comentários e curtidas em tempo real. Back-end em Laravel e
+             Livewire, login com Passkeys e dois fatores, testes automatizados com Pest.</p>
+          <ul class="chips"><li>PHP</li><li>Laravel</li><li>Livewire</li><li>MySQL</li></ul>
+          <p class="projeto-links"><a href="https://github.com/EmanoelLuiz01/Trash_hunters_2" target="_blank" rel="noopener">Código ↗</a></p>
+        </article>
+
+        <article class="projeto">
+          <p class="projeto-tipo">Jogo · Svelte</p>
+          <h3>Puzzle</h3>
+          <p>Jogo de quebra-cabeça feito em Svelte. Outras pessoas gostaram tanto que
+             fizeram fork para estudar e evoluir o código.</p>
+          <ul class="chips"><li>Svelte</li><li>JavaScript</li><li>CSS3</li></ul>
+          <p class="projeto-links"><a href="https://github.com/EmanoelLuiz01/Puzzle" target="_blank" rel="noopener">Código ↗</a></p>
+        </article>
+
+      </div>
+      <p class="projetos-mais">
+        E tem mais: controle de presença, redesign de app com tema de terror, CRUD de clínica
+        em PHP, mosaico de filmes, jogo da memória e uma página em homenagem ao Tux. 🐧
+        <a href="https://github.com/EmanoelLuiz01?tab=repositories" target="_blank" rel="noopener">Ver todos os 24 projetos ↗</a>
+      </p>
+    </section>
+
+    <!-- ===== PUBLICAÇÕES ===== -->
+    <section id="publicacoes" class="secao revelar">
+      <h2><span class="numero">03.</span> O que eu compartilho</h2>
+      <p class="secao-intro">Gosto de registrar o que aprendo e ensino. Alguns momentos que
+         compartilhei no <a href="https://www.linkedin.com/in/emanoel-silva-3b52b9277" target="_blank" rel="noopener">LinkedIn</a>:</p>
+      <div class="projetos-grid">
+        <article class="projeto">
+          <p class="projeto-tipo">Ensino · 2026</p>
+          <h3>Aula prática de Terminal Linux</h3>
+          <p>Conduzi, junto com uma colega, uma aula prática de terminal para a turma do IFPE —
+             mkdir, ls, nano, cat. Ensinar como monitor me mostrou que clareza e paciência
+             fazem parte de dominar o conteúdo. Foi minha publicação mais vista.</p>
+          <ul class="chips"><li>Linux</li><li>Terminal</li><li>Monitoria</li></ul>
+        </article>
+        <article class="projeto">
+          <p class="projeto-tipo">Ferramentas · 2026</p>
+          <h3>Programando no Neovim</h3>
+          <p>Comecei a programar com Neovim direto no terminal, com o Neo-tree como explorador
+             de arquivos. Personalizar meu próprio ambiente virou parte dos estudos de
+             desenvolvimento web, PHP, Laravel e Linux.</p>
+          <ul class="chips"><li>Neovim</li><li>Vim</li><li>Linux</li></ul>
+        </article>
+        <article class="projeto">
+          <p class="projeto-tipo">Reflexão · 2026</p>
+          <h3>Engenharia de software além do código</h3>
+          <p>Com IA, novas linguagens e frameworks surgindo toda hora, defendo que desenvolver
+             software vai além de fazer o código funcionar: é entender o problema, planejar,
+             manter e evoluir sistemas — sem esquecer segurança, custos e as pessoas que usam.</p>
+          <ul class="chips"><li>Engenharia de Software</li><li>IA</li><li>Soft skills</li></ul>
+        </article>
+        <article class="projeto">
+          <p class="projeto-tipo">Equipe · 2026</p>
+          <h3>Jogo da Memória com Scrum</h3>
+          <p>Projeto em equipe na disciplina de Projeto e Prática: um Jogo da Memória completo,
+             construído com backlog e fluxo ágil — do Backlog ao Done, com revisão de código
+             e gestão de tarefas.</p>
+          <ul class="chips"><li>JavaScript</li><li>Scrum</li><li>Agile</li></ul>
+        </article>
+        <article class="projeto">
+          <p class="projeto-tipo">Front-end · 2025</p>
+          <h3>Quebra-cabeça deslizante em Svelte</h3>
+          <p>Jogo em equipe com matriz 2D, embaralhamento Fisher-Yates, validação de vitória e
+             CSS Grid responsivo. Foi meu mergulho na reatividade do Svelte.</p>
+          <ul class="chips"><li>Svelte</li><li>JavaScript</li><li>CSS Grid</li></ul>
+        </article>
+        <article class="projeto">
+          <p class="projeto-tipo">Desde 2023</p>
+          <h3>Registrando a jornada</h3>
+          <p>Desde os primeiros posts — um projeto de agência bancária em Java, estudos de banco
+             de dados, exercícios em Node.js — compartilho cada passo. Olhar pra trás e ver a
+             evolução é parte do processo.</p>
+          <ul class="chips"><li>Java</li><li>Node.js</li><li>SQL</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== TRAJETÓRIA ===== -->
+    <section id="trajetoria" class="secao revelar">
+      <h2><span class="numero">04.</span> Trajetória</h2>
+      <p>
+        Comecei a programar e publicar meus códigos em 2023 e não parei mais: são
+        <strong>178 contribuições no último ano</strong>, com projetos novos praticamente
+        todo mês — só em dezembro de 2026 foram três projetos novos e commits em quatro frentes.
+      </p>
+      <ol class="linha-tempo">
+        <li><strong>2023</strong><span>Primeiros projetos em Java e JavaScript — e trabalho voluntário ensinando crianças a usar o computador no convento de Igarassu.</span></li>
+        <li><strong>2025</strong><span>Entrada no IFPE Campus Igarassu e aluno bolsista no projeto de extensão Dpex.</span></li>
+        <li><strong>2026</strong><span>Migração para o Linux, aula de terminal para a turma, Trash Hunters e estágio de suporte técnico na DAGAI.</span></li>
+        <li><strong>Agora</strong><span>Concluindo a formação em Informática para Internet e aberto a novas oportunidades.</span></li>
+      </ol>
+
+      <h3>Além do código</h3>
+      <div class="cards-3">
+        <article class="card">
+          <h4>🐧 Linux no dia a dia</h4>
+          <p>Uso Zorin OS como sistema principal e gosto de personalizar e entender meu ambiente.</p>
+        </article>
+        <article class="card">
+          <h4>👥 Trabalho em equipe</h4>
+          <p>Muitos projetos nasceram em dupla ou em grupo, com código revisado e construído junto.</p>
+        </article>
+        <article class="card">
+          <h4>📚 Sempre aprendendo</h4>
+          <p>De Java a Svelte, de PHP a segurança: cada projeto novo é uma desculpa para aprender algo.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section id="contato" class="secao contato revelar">
+      <h2><span class="numero">05.</span> Vamos conversar?</h2>
+      <p>Tem um projeto em mente, uma oportunidade ou só quer trocar ideia sobre tecnologia?
+         Minha caixa de entrada está aberta.</p>
+      <div class="hero-botoes">
+        <a class="btn btn-principal" href="mailto:emanoelluiz0512@gmail.com">✉️ Mandar e-mail</a>
+        <a class="btn btn-secundario" href="https://www.linkedin.com/in/emanoel-silva-3b52b9277" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-secundario" href="https://github.com/EmanoelLuiz01" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© <span id="ano"></span> Emanoel Luiz · Igarassu, Pernambuco 🐧</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

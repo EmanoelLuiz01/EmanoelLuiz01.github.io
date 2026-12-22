@@ -31,7 +31,7 @@ document.querySelectorAll(".revelar").forEach(el => observador.observe(el));
   if (!alvo || !saida) return;
   const comando = "./apresentacao.sh";
   const linhas = [
-    "Desenvolvedor web de Igarassu/PE",
+    "Desenvolvedor web de Abreu e Lima/PE",
     "IFPE · DAGAI · Linux · Neovim",
     "24 projetos · 178 contribuições no ano",
     "status: aberto a oportunidades ✓",

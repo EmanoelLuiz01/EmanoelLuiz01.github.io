@@ -265,7 +265,7 @@ a:hover { text-decoration: underline; }
 .terminal-saida div.mostrar { opacity: 1; transform: none; }
 
 .letreiro { overflow: hidden; border-bottom: 1px solid var(--borda); padding: .8rem 0; background: var(--superficie); }
-.letreiro-trilho { display: flex; width: max-content; animation: letreiro 26s linear infinite; }
+.letreiro-trilho { display: flex; width: max-content; animation: letreiro 52s linear infinite; }
 .letreiro-trilho span { font-family: ui-monospace, monospace; font-weight: 700; color: var(--verde); white-space: nowrap; font-size: .95rem; }
 @keyframes letreiro { to { transform: translateX(-50%); } }
 
